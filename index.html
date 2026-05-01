@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DreamJobs</title>
+  <link rel="stylesheet" href="./index.css">
+
+  <!-- Bootstrap + Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<style>
+  .text-success{
+      color: #07351a !important;
+    }   
+
+  .bg-success{
+    background-color: #07351a !important;
+  }  
+</style>
+</head>
+
+<body>
+
+ 
+  <div id="navbar"></div>
+
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero-section py-5 m-0">
+    <div class="container py-5">
+      <div class="row align-items-center g-5">
+
+        <!-- LEFT CONTENT -->
+        <div class="col-lg-6">
+
+          <span class="badge bg-light text-success border rounded-pill px-3 py-2 small">
+            ✨ SENIOR & LEADERSHIP · GCC
+          </span>
+
+          <h1 class="fw-bold mt-3 display-5">
+            Stop applying.<br>
+            Start being <span class="text-success fst-italic">positioned.</span>
+          </h1>
+
+          <p class="text-muted mt-3">
+            Khaleej Careers is a strategic career platform for mid, senior and leadership professionals across UAE, KSA,
+            Qatar, Oman and Bahrain. Built around visibility, positioning and the hidden job market — not the noise.
+          </p>
+
+          <!-- SEARCH (FIXED INLINE) -->
+          <div class="bg-white shadow d-flex align-items-center gap-2 p-2 mt-4 search-box">
+            <div class="border-end">
+            <input type="text" class="form-control border-0" placeholder="Job title">
+            </div>
+            <div class="border-end">
+              <input type="text" class="form-control border-0" placeholder="Location">
+            </div> 
+            <div class="border-end">
+              <input type="text" class="form-control border-0" placeholder="Experience">
+
+            </div>
+            <!-- <button class="btn btn-success px-1 btn-small">Search Jobs →</button> -->
+            <div>
+              <button style="width: 150px;" class="btn btn-success px-1">Search Jobs →</button>
+            </div>
+          </div>
+
+          <!-- BUTTONS -->
+          <div class="mt-3 d-flex flex-wrap gap-2">
+            <button class="btn btn-success text-white rounded-pill px-4">Upload your CV</button>
+            <button class="btn btn-outline-secondary rounded-pill px-4">
+              Browse curated jobs →
+            </button>
+          </div>
+
+          <!-- STATS -->
+          <div class="row mt-4 text-center text-md-start">
+            <div class="col-4">
+              <div class="stat fs-4 text-success">80+</div>
+              <small class="text-muted">Job portals reached</small>
+            </div>
+            <div class="col-4">
+              <div class="stat fs-4 text-success">~90%</div>
+              <small class="text-muted">Competition reduced</small>
+            </div>
+            <div class="col-4">
+              <div class="stat fs-4 text-success">GCC</div>
+              <small class="text-muted">Region focused</small>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- RIGHT IMAGE -->
+        <div class="col-lg-6 text-center position-relative">
+
+          <div class="hero-img-card">
+
+            <!-- Image -->
+            <img src="./images/banner image png.png" class="img-fluid" alt="profile">
+
+
+
+          </div>
+
+                      <!-- Floating Card 1 -->
+            <div class="floating-card card-1">
+              <!-- <div class="fw-semibold">Match score</div>
+              <div class="fs-5 fw-bold">92%</div>
+              <small>via role brief</small> -->
+
+              <div class="container">
+                <div class="row g-4 justify-content-center">
+
+                  <!-- Card 1 -->
+                  <div class="col-12">
+                    <div class="card card-green p-2 shadow border-0 rounded-4">
+                      <small class="text-uppercase opacity-75">Resume Parsed</small>
+                      <h6 class="mt-2">Match score</h6>
+
+                      <h1 class="fw-bold text-white">92%</h1>
+                      <small class="opacity-75">vs role brief</small>
+
+                      <div class="progress my-3" style="height: 6px;">
+                        <div class="progress-bar" style="width: 92%"></div>
+                      </div>
+
+                      <div class="d-flex flex-wrap gap-2">
+                        <span class="badge-soft">Strategy</span>
+                        <span class="badge-soft">SaaS</span>
+                        <span class="badge-soft bg-white text-dark">+3 more</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating Card 2 -->
+            <div class="floating-card card-2">
+              <!-- <div class="fw-semibold">Career • Recruiter</div>
+              <small>"Profile fits a Lead PM role"</small> -->
+
+                                <!-- Card 2 -->
+
+                  <div class="container">
+                <div class="row g-4 justify-content-center"></div>
+                  <div class="col-12">
+                    <div class="card card-light p-2 shadow border-0 bg-white rounded-4">
+                      <div class="d-flex justify-content-between align-items-start">
+                        <div>
+                          <h6 class="mb-1">Careem · Recruiter</h6>
+                          <small class="text-muted">Reached out · 2m ago</small>
+                        </div>
+                        <span class="badge bg-success text-white">NEW</span>
+                      </div>
+
+                      <p class="mt-3 mb-4 text-muted" style="text-align: left;">
+                        "Your profile fits a Lead PM role we're hiring for in Riyadh."
+                      </p>
+
+                      <div class="d-flex gap-2">
+                        <button class="btn btn-outline-secondary rounded-pill px-3">Decline</button>
+                        <button class="btn btn-accept px-3 btn-success rounded-pill">Accept →</button>
+                      </div>
+                    </div>
+                  </div>
+
+                  </div></div>
+            </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ===== CATEGORY SECTION ===== -->
+  <section class="category-section py-5 mt-5" style="display: none;">
+    <div class="container">
+
+      <!-- HEADER -->
+      <div class="d-flex justify-content-between align-items-center flex-wrap mb-4">
+        <div>
+          <h2 class="fw-bold">Browse by Category</h2>
+          <p class="text-muted">Explore opportunities across high-growth industries.</p>
+        </div>
+
+        <button class="btn btn-outline-secondary rounded-3 mt-2 mt-md-0">
+          View All Categories <i class="bi bi-arrow-right"></i>
+        </button>
+      </div>
+
+      <!-- CARDS -->
+      <div class="row g-4">
+
+        <!-- CARD -->
+        <div class="col-md-3 col-sm-6">
+          <div class="category-card bg-white shadow-sm rounded-4 p-4 text-center h-100">
+            <div class="icon-box rounded-3 d-flex align-items-center justify-content-center mx-auto mb-3">
+              <i class="bi bi-laptop fs-4"></i>
+            </div>
+            <div class="fw-semibold">Technology</div>
+            <small class="text-muted">1.2k+ open positions</small>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="category-card bg-white shadow-sm rounded-4 p-4 text-center h-100">
+            <div class="icon-box rounded-3 d-flex align-items-center justify-content-center mx-auto mb-3">
+              <i class="bi bi-heart-pulse fs-4"></i>
+            </div>
+            <div class="fw-semibold">Healthcare</div>
+            <small class="text-muted">850+ open positions</small>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="category-card bg-white shadow-sm rounded-4 p-4 text-center h-100">
+            <div class="icon-box rounded-3 d-flex align-items-center justify-content-center mx-auto mb-3">
+              <i class="bi bi-graph-up fs-4"></i>
+            </div>
+            <div class="fw-semibold">Finance</div>
+            <small class="text-muted">640+ open positions</small>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="category-card bg-white shadow-sm rounded-4 p-4 text-center h-100">
+            <div class="icon-box rounded-3 d-flex align-items-center justify-content-center mx-auto mb-3">
+              <i class="bi bi-megaphone fs-4"></i>
+            </div>
+            <div class="fw-semibold">Marketing</div>
+            <small class="text-muted">420+ open positions</small>
+          </div>
+        </div>
+
+        <!-- remaining cards same as your original -->
+
+      </div>
+
+      <!-- CARDS -->
+      <div class="row g-4 mt-3">
+
+        <!-- CARD -->
+        <div class="col-md-3 col-sm-6">
+          <div class="category-card bg-white shadow-sm rounded-4 p-4 text-center h-100">
+            <div class="icon-box rounded-3 d-flex align-items-center justify-content-center mx-auto mb-3">
+              <i class="bi bi-laptop fs-4"></i>
+            </div>
+            <div class="fw-semibold">Technology</div>
+            <small class="text-muted">1.2k+ open positions</small>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="category-card bg-white shadow-sm rounded-4 p-4 text-center h-100">
+            <div class="icon-box rounded-3 d-flex align-items-center justify-content-center mx-auto mb-3">
+              <i class="bi bi-heart-pulse fs-4"></i>
+            </div>
+            <div class="fw-semibold">Healthcare</div>
+            <small class="text-muted">850+ open positions</small>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="category-card bg-white shadow-sm rounded-4 p-4 text-center h-100">
+            <div class="icon-box rounded-3 d-flex align-items-center justify-content-center mx-auto mb-3">
+              <i class="bi bi-graph-up fs-4"></i>
+            </div>
+            <div class="fw-semibold">Finance</div>
+            <small class="text-muted">640+ open positions</small>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="category-card bg-white shadow-sm rounded-4 p-4 text-center h-100">
+            <div class="icon-box rounded-3 d-flex align-items-center justify-content-center mx-auto mb-3">
+              <i class="bi bi-megaphone fs-4"></i>
+            </div>
+            <div class="fw-semibold">Marketing</div>
+            <small class="text-muted">420+ open positions</small>
+          </div>
+        </div>
+
+        <!-- remaining cards same as your original -->
+
+      </div>
+    </div>
+  </section>
+
+  <section class="jobs-section py-5" style="display: none;">
+    <div class="container">
+
+      <!-- Header -->
+      <div class="d-flex justify-content-between align-items-center flex-wrap mb-4">
+        <div>
+          <h2 class="fw-bold">Featured Opportunities</h2>
+          <p class="text-muted mb-0">Hand-picked positions from companies actively hiring.</p>
+        </div>
+        <a href="#" class="text-success text-decoration-none mt-2 mt-md-0">
+          View All Jobs <i class="bi bi-arrow-right"></i>
+        </a>
+      </div>
+
+      <!-- Cards -->
+      <div class="row g-4">
+
+        <!-- Card 1 -->
+        <div class="col-md-6">
+          <div class="job-card bg-white shadow-sm p-4 h-100">
+
+            <div class="d-flex align-items-start mb-3">
+              <div class="job-icon rounded d-flex align-items-center justify-content-center me-3">
+                <i class="bi bi-building"></i>
+              </div>
+              <div>
+                <h6 class="fw-semibold mb-0">Senior React Developer</h6>
+                <small class="text-muted">TechFlow Solutions</small>
+              </div>
+            </div>
+
+            <div class="d-flex justify-content-between text-muted small mb-2">
+              <span><i class="bi bi-geo-alt"></i> San Francisco, CA</span>
+              <span><i class="bi bi-currency-dollar"></i> $120k - $160k</span>
+            </div>
+
+            <div class="mb-3">
+              <span class="tag me-2">Full-time</span>
+              <span class="tag tag-outline">Senior</span>
+            </div>
+
+            <p class="text-muted small">
+              Join our team to build cutting-edge web applications using React and modern JavaScript frameworks.
+            </p>
+
+            <hr>
+
+            <div class="d-flex justify-content-between align-items-center">
+              <a href="#" class="text-success text-decoration-none">View Details</a>
+              <i class="bi bi-arrow-right text-success"></i>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-md-6">
+          <div class="job-card bg-white shadow-sm p-4 h-100">
+
+            <div class="d-flex align-items-start mb-3">
+              <div class="job-icon rounded d-flex align-items-center justify-content-center me-3">
+                <i class="bi bi-building"></i>
+              </div>
+              <div>
+                <h6 class="fw-semibold mb-0">Product Manager</h6>
+                <small class="text-muted">Meridian Labs</small>
+              </div>
+            </div>
+
+            <div class="d-flex justify-content-between text-muted small mb-2">
+              <span><i class="bi bi-geo-alt"></i> Remote</span>
+              <span><i class="bi bi-currency-dollar"></i> $95k - $135k</span>
+            </div>
+
+            <div class="mb-3">
+              <span class="tag me-2">Full-time</span>
+              <span class="tag tag-outline">Mid</span>
+            </div>
+
+            <p class="text-muted small">
+              Lead product strategy and development for our innovative SaaS platform.
+            </p>
+
+            <hr>
+
+            <div class="d-flex justify-content-between align-items-center">
+              <a href="#" class="text-success text-decoration-none">View Details</a>
+              <i class="bi bi-arrow-right text-success"></i>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-6">
+          <div class="job-card bg-white shadow-sm p-4 h-100">
+
+            <div class="d-flex align-items-start mb-3">
+              <div class="job-icon rounded d-flex align-items-center justify-content-center me-3">
+                <i class="bi bi-building"></i>
+              </div>
+              <div>
+                <h6 class="fw-semibold mb-0">UX Designer</h6>
+                <small class="text-muted">Coastal Digital</small>
+              </div>
+            </div>
+
+            <div class="d-flex justify-content-between text-muted small mb-2">
+              <span><i class="bi bi-geo-alt"></i> New York, NY</span>
+              <span><i class="bi bi-currency-dollar"></i> $87k - $124k</span>
+            </div>
+
+            <div class="mb-3">
+              <span class="tag me-2">Full-time</span>
+              <span class="tag tag-outline">Mid</span>
+            </div>
+
+            <p class="text-muted small">
+              Create beautiful, user-centered designs for web and mobile applications.
+            </p>
+
+            <hr>
+
+            <div class="d-flex justify-content-between align-items-center">
+              <a href="#" class="text-success text-decoration-none">View Details</a>
+              <i class="bi bi-arrow-right text-success"></i>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-md-6">
+          <div class="job-card bg-white shadow-sm p-4 h-100">
+
+            <div class="d-flex align-items-start mb-3">
+              <div class="job-icon rounded d-flex align-items-center justify-content-center me-3">
+                <i class="bi bi-building"></i>
+              </div>
+              <div>
+                <h6 class="fw-semibold mb-0 text-success">DevOps Engineer</h6>
+                <small class="text-muted">CloudScale Inc</small>
+              </div>
+            </div>
+
+            <div class="d-flex justify-content-between text-muted small mb-2">
+              <span><i class="bi bi-geo-alt"></i> Austin, TX</span>
+              <span><i class="bi bi-currency-dollar"></i> $105k - $145k</span>
+            </div>
+
+            <div class="mb-3">
+              <span class="tag me-2">Full-time</span>
+              <span class="tag tag-outline">Senior</span>
+            </div>
+
+            <p class="text-muted small">
+              Build and maintain scalable cloud infrastructure for high-traffic applications.
+            </p>
+
+            <hr>
+
+            <div class="d-flex justify-content-between align-items-center">
+              <a href="#" class="text-success text-decoration-none">View Details</a>
+              <i class="bi bi-arrow-right text-success"></i>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="how-section py-5 text-center mt-5">
+    <div class="container py-5 mt-5">
+
+      <!-- Header -->
+      <h2 class="fw-bold mb-2">How It Works</h2>
+      <p class="text-muted mb-5">
+        Your journey to a better career starts with four simple steps.
+      </p>
+
+      <!-- Steps -->
+      <div class="row g-4">
+
+        <!-- Step 1 -->
+        <div class="col-md-4 col-sm-6">
+          <div class="step-card bg-white shadow-sm p-4 position-relative h-100">
+            <div class="step-number">01</div>
+            <div class="step-icon rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3">
+              <i class="bi bi-file-earmark-arrow-up fs-4"></i>
+
+            </div>
+            <h6 class="fw-semibold">CV Uploaded</h6>
+            <p class="text-muted small mb-0">
+             Share your profile securely. We capture your experience, role focus and target geography.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="col-md-4 col-sm-6">
+          <div class="step-card bg-white shadow-sm p-4 position-relative h-100">
+            <div class="step-number">02</div>
+            <div class="step-icon rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3">
+              <i class="bi bi-search fs-4"></i>
+             
+            </div>
+            <h6 class="fw-semibold">Analyzing & Positioning</h6>
+            <p class="text-muted small mb-0">
+              Our team and AI engine reposition your profile for ATS, recruiter search and decision-makers.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="col-md-4 col-sm-6">
+          <div class="step-card bg-white shadow-sm p-4 position-relative h-100">
+            <div class="step-number">03</div>
+            <div class="step-icon rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3">
+              <i class="bi bi-person-plus fs-4"></i>
+
+            </div>
+            <h6 class="fw-semibold">Jobs Matched & Delivered</h6>
+            <p class="text-muted small mb-0">
+           Curated opportunities — including hidden mandates — surface to you and to recruiters who matter.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 4 -->
+        <!-- <div class="col-md-3 col-sm-6">
+          <div class="step-card bg-white shadow-sm p-4 position-relative h-100">
+            <div class="step-number">04</div>
+            <div class="step-icon rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3">
+              <i class="bi bi-send fs-4"></i>
+            </div>
+            <h6 class="fw-semibold">Apply Easily</h6>
+            <p class="text-muted small mb-0">
+              Send your application to companies with a single click.
+            </p>
+          </div>
+        </div> -->
+
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services-section py-5">
+    <div class="container">
+
+      <!-- Header -->
+      <div class="row align-items-center mb-5">
+        <div class="col-lg-7">
+          <small class="service-tag text-success d-block mb-2">CAREER SOLUTIONS</small>
+          <h2 class="fw-bold">
+            Five services. One <em>strategic</em> objective.
+          </h2>
+        </div>
+        <div class="col-lg-5 text-muted">
+          Each engagement is built around positioning, visibility and access — not volume.
+        </div>
+      </div>
+
+      <!-- Cards -->
+      <div class="row g-4">
+
+        <!-- Card 1 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="service-card position-relative">
+            <div class="arrow">↗</div>
+            <small class="service-tag text-success">SERVICE 01</small>
+            <h5 class="mt-2">Resume Writing</h5>
+            <p class="text-muted small mb-0">
+              Positioned. Polished. Reviewed by recruiters who hire across the GCC.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="service-card position-relative">
+            <div class="arrow">↗</div>
+            <small class="service-tag text-success">SERVICE 02</small>
+            <h5 class="mt-2">LinkedIn Optimization</h5>
+            <p class="text-muted small mb-0">
+              A profile that surfaces in the right searches, at the right time.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="service-card position-relative">
+            <div class="arrow">↗</div>
+            <small class="service-tag text-success">SERVICE 03</small>
+            <h5 class="mt-2">Interview Preparation</h5>
+            <p class="text-muted small mb-0">
+              Walk into the room with a clear narrative and a stronger presence.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="service-card position-relative">
+            <div class="arrow">↗</div>
+            <small class="service-tag text-success">SERVICE 04</small>
+            <h5 class="mt-2">Career Navigator</h5>
+            <p class="text-muted small mb-0">
+              Stop applying. Start being found by the right people.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="service-card position-relative">
+            <div class="arrow">↗</div>
+            <small class="service-tag text-success">SERVICE 05</small>
+            <h5 class="mt-2">Leadership Aid</h5>
+            <p class="text-muted small mb-0">
+              An end-to-end positioning programme for senior & C-suite professionals.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+    <section class="hero-section py-5 bg-white">
+    <div class="container">
+      <div class="row align-items-center g-5">
+
+        <!-- LEFT CONTENT -->
+        <div class="col-lg-6">
+          <p class="eyebrow">INTERVIEW, SHARPENED</p>
+
+          <h1 class="hero-title">
+            Walk in with a <span>narrative</span>, not just answers.
+          </h1>
+
+          <p class="hero-desc">
+            At a senior level, interviews aren’t about ticking boxes. They’re about how you
+            position your decisions, your impact and your leadership. We rehearse the conversations
+            that actually matter – strategic, stakeholder-heavy, board-room ready.
+          </p>
+
+          <ul class="feature-list">
+            <li>Structured leadership-level mock sessions</li>
+            <li>Sharpened narrative around impact & decisions</li>
+            <li>Stakeholder & board-conversation drills</li>
+            <li>Personalised feedback and replay</li>
+          </ul>
+
+          <button class="btn btn-primary custom-btn">
+            Start Now →
+          </button>
+        </div>
+
+        <!-- RIGHT CARD -->
+        <div class="col-lg-6">
+          <div class="mock-card">
+
+            <div class="card-header-text">
+              <small>Leadership Track • Senior Sessions • Mock 14</small>
+              <h5>Senior Strategy Mock – Round 3</h5>
+              <p>A scenario-based dialogue covering team scaling, board reporting, and a cross-functional restructure.</p>
+            </div>
+
+            <div class="video-row">
+              <div class="video-box bg-dark">
+                <span>🎥</span>
+                <div class="tag text-white">INTERVIEWER</div>
+              </div>
+
+              <div class="chart-box">
+                <div class="bars"></div>
+                <span>YOU</span>
+              </div>
+            </div>
+
+            <div class="progress-wrapper">
+              <small>COMPLETED ANSWERS</small>
+              <div class="progress">
+                <div class="progress-bar" style="width: 60%"></div>
+              </div>
+            </div>
+
+            <div class="question-box">
+              <small>CURRENT QUESTION</small>
+              <p>
+                “Walk me through a transformation you led where you had to align
+                three competing leadership priorities.”
+              </p>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+ <section class="why-section py-5">
+    <div class="container">
+
+      <!-- Header -->
+      <div class="mb-4">
+        <h2 class="fw-bold">Why Choose Us</h2>
+        <p class="text-muted mb-0">
+          We build tools that empower your career growth, making the job hunt smoother and faster.
+        </p>
+      </div>
+
+      <!-- Grid -->
+      <div class="row g-4">
+
+        <!-- Left Big Card -->
+        <div class="col-lg-8">
+          <div class="card-custom bg-green p-4 h-100 position-relative">
+            <h5 class="fw-semibold">Smart Profile Matching</h5>
+            <p class="small mb-0" style="max-width:400px;">
+              Our advanced algorithms match your unique skills and experience with roles where you'll thrive,
+              eliminating the noise.
+            </p>
+            <i class="bi bi-bullseye position-absolute top-0 end-0 m-4 fs-2 opacity-50"></i>
+          </div>
+        </div>
+
+        <!-- Right Small Card -->
+        <div class="col-lg-4">
+          <div class="card-custom bg-white shadow-sm p-4 h-100">
+            <div class="icon-box rounded d-flex align-items-center justify-content-center mb-3">
+              <i class="bi bi-lightning"></i>
+            </div>
+            <h6 class="fw-semibold">1-Click Apply</h6>
+            <p class="text-muted small mb-0">
+              Save your resume once and apply to multiple positions instantly.
+            </p>
+          </div>
+        </div>
+
+        <!-- Bottom Left Card -->
+        <div class="col-lg-4">
+          <div class="card-custom bg-white shadow-sm p-4 h-100">
+            <div class="icon-box rounded d-flex align-items-center justify-content-center mb-3">
+              <i class="bi bi-shield-check"></i>
+            </div>
+            <h6 class="fw-semibold">Verified Employers</h6>
+            <p class="text-muted small mb-0">
+              Every company is vetted to ensure safe, legitimate opportunities.
+            </p>
+          </div>
+        </div>
+
+        <!-- Bottom Right Big Card -->
+        <div class="col-lg-8">
+          <div class="card-custom bg-dark-gradient p-4 h-100 d-flex flex-column justify-content-center">
+            <h5 class="fw-semibold">Real-time Job Alerts</h5>
+            <p class="small">
+              Never miss out. Get notified the second a relevant job is posted by your favorite companies.
+            </p>
+            <button class="btn btn-success btn-sm w-auto">Set Up Alerts</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  
+<div id="footer"></div>
+<script>
+  // Load Footer
+  fetch("/includes/footer.html")
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById("footer").innerHTML = data;
+    });
+
+  // Load Navbar + Apply Active Class
+  fetch("/includes/header.html")
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById("navbar").innerHTML = data;
+
+      // 👉 NOW navbar exists
+      const path = window.location.pathname;
+      console.log(path)
+      if (path === "/" || path.includes("index")) {
+        document.getElementById("index")?.classList.add("active");
+      } else if (path.includes("about")) {
+        document.getElementById("about")?.classList.add("active");
+      } else if (path.includes("contact")) {
+        document.getElementById("contact")?.classList.add("active");
+      } else {
+        document.getElementById("cr")?.classList.add("active");
+      }
+    });
+</script>
+</body>
+
+</html>
